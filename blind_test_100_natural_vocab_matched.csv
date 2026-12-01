@@ -1,0 +1,101 @@
+﻿id,text,label,category
+1,My depression got much heavier lately and I feel exhausted from just being alive.,1,Explicit Depression
+2,Cooking a warm meal at home and reading a good book made tonight feel peaceful.,0,Recovery/Positive
+3,I lost interest in everything I used to love and feel completely alone in my depression.,1,Explicit Depression
+4,I am proud of the progress I made this month in keeping a healthy sleep routine.,0,Recovery/Positive
+5,A good workout and cold water turned a slow morning into a great day.,0,Recovery/Positive
+6,I made cold tea at home and sat by the window while waiting for the rain to stop.,0,Everyday/Neutral
+7,"I feel completely worthless and isolated from everyone around me, with no future left.",1,Explicit Depression
+8,Opening up to someone I trust brought a real sense of relief today.,0,Recovery/Positive
+9,Even a simple phone call can make my heart race and my throat feel tight.,1,Anxiety/Panic
+10,Even sending a short reply to a message felt like lifting a giant stone with a tired hand.,1,Implicit/Metaphorical
+11,My internet dropped during the final upload and I feel like my soul just left my body.,0,Sarcasm/Hyperbole
+12,I am learning to be more patient and kind to myself every single day.,0,Recovery/Positive
+13,Simple breathing practice helped me stay calm and focused during a busy afternoon.,0,Recovery/Positive
+14,I feel like a heavy burden to everyone I know and stay depressed most of the day.,1,Explicit Depression
+15,"I can not even feel angry anymore, just flat, empty, and weighed down by nothing clear.",1,Implicit/Metaphorical
+16,A sudden surge of panic made me feel like I had to escape the room right away.,1,Anxiety/Panic
+17,"I have felt deeply hopeless and empty for a long time, and nothing can bring me joy.",1,Explicit Depression
+18,"Low mood, deep emptiness, and harsh self hate have taken over my entire life.",1,Explicit Depression
+19,"I spilled hot coffee all over my white shirt right before class, end me now.",0,Sarcasm/Hyperbole
+20,I feel overwhelmed by a tiny choice and quickly spiral into anxious fear.,1,Anxiety/Panic
+21,When a loud crowd surrounded me I felt trapped and my pulse jumped right away.,1,Anxiety/Panic
+22,I spent most of the afternoon organizing my desk and sorting old paperwork.,0,Everyday/Neutral
+23,Listening to good music while cleaning my room left me feeling clear and happy.,0,Recovery/Positive
+24,"Life felt muted and far away, like listening to the world through a thick wall.",1,Implicit/Metaphorical
+25,"Heavy rain started the exact second I walked outside without a jacket, love that for me.",0,Sarcasm/Hyperbole
+26,"Constant guilt, worthlessness, and despair have been weighing on me day after day.",1,Explicit Depression
+27,"I keep watching the clock hoping the day will end, without knowing what I am even waiting for.",1,Implicit/Metaphorical
+28,Warm sun and a relaxed weekend gave me plenty of energy for the new week.,0,Recovery/Positive
+29,"I put on a fake smile when people talk to me, then collapse completely once I am alone.",1,Implicit/Metaphorical
+30,There is a thick fog in my head that made every tomorrow look heavy and distant.,1,Implicit/Metaphorical
+31,We tried a new noodle shop near campus and the soup tasted surprisingly rich.,0,Everyday/Neutral
+32,"Oh great, my laptop froze right before the deadline, just kill me now haha.",0,Sarcasm/Hyperbole
+33,My hand is shaking and my chest felt tight even though nothing dangerous is happening right now.,1,Anxiety/Panic
+34,I switched my study playlist to soft piano music so I could concentrate better.,0,Everyday/Neutral
+35,"I dropped my warm pizza face down on the kitchen floor, why would fate do this.",0,Sarcasm/Hyperbole
+36,"Little by little, my confidence and energy are coming back in a steady way.",0,Recovery/Positive
+37,I move through each day like a ghost in a movie nobody cared to watch.,1,Implicit/Metaphorical
+38,Tomorrow morning I will visit the local market to look for fresh food and bread.,0,Everyday/Neutral
+39,A quiet morning walk in the park left me feeling calm and refreshed.,0,Recovery/Positive
+40,"My train arrived right on time today, which made the morning commute smooth.",0,Everyday/Neutral
+41,"Sudden sweating, a pounding heart, and fear of losing control came out of nowhere.",1,Anxiety/Panic
+42,I am planning to watch a classic movie tonight after finishing my laundry.,0,Everyday/Neutral
+43,My mind will not shut off at night and I keep replaying every small mistake I made today.,1,Anxiety/Panic
+44,Waiting in slow traffic for an hour just to buy bread is pure torture.,0,Sarcasm/Hyperbole
+45,"The room is so quiet, and the heavy weight on my chest will never fade no matter how much I sleep.",1,Implicit/Metaphorical
+46,"I have to wake up at five in the morning for a meeting, I am literally dying.",0,Sarcasm/Hyperbole
+47,I woke up with my heart pounding and an immediate feeling of impending doom.,1,Anxiety/Panic
+48,"I keep showing up out of pure habit, with almost no spark left inside me.",1,Implicit/Metaphorical
+49,"There is no hope left in how I see my future right now, only heavy grief and pain.",1,Explicit Depression
+50,Another long Monday morning lecture and I am officially dead inside haha.,0,Sarcasm/Hyperbole
+51,Even good news passed right through me like cold wind without leaving any warmth behind.,1,Implicit/Metaphorical
+52,I have been worrying nonstop about everything and can not catch a calm breath.,1,Anxiety/Panic
+53,I finished a hard project this week and feel excited about what will come next.,0,Recovery/Positive
+54,I can not stop overthinking the worst case scenario and my stomach stayed in a knot all afternoon.,1,Anxiety/Panic
+55,Our team spent an hour checking the schedule before picking a date for the presentation.,0,Everyday/Neutral
+56,"Sleep can not fix this tired feeling anymore, and I wake up just as drained as the night before.",1,Implicit/Metaphorical
+57,I am starting to feel like myself again and looking forward to next month.,0,Recovery/Positive
+58,It took me almost the whole morning just to convince myself to stand up and wash my face.,1,Implicit/Metaphorical
+59,Meeting a close friend for coffee made me laugh harder than I have in a long time.,0,Recovery/Positive
+60,Constant tension in my shoulder and a racing mind made it impossible to focus today.,1,Anxiety/Panic
+61,"I keep staring at the ceiling for a long time, wondering if this exhausting routine even meant anything.",1,Implicit/Metaphorical
+62,I finally started going to therapy and taking one small step forward every day.,0,Recovery/Positive
+63,I am thinking about learning how to cook simple soup on Sunday afternoon.,0,Everyday/Neutral
+64,"Every single day felt overwhelming and hopeless, filled with a deep sadness I could not shake.",1,Explicit Depression
+65,"I feel totally disconnected from life, sad all the time, and completely without hope.",1,Explicit Depression
+66,"That two hour meeting could have been a short email, I am losing my mind.",0,Sarcasm/Hyperbole
+67,I feel profoundly lonely and depressed even when people try to reach out to me.,1,Explicit Depression
+68,Taking a proper break this afternoon helped me come back feeling fresh and motivated.,0,Recovery/Positive
+69,"I am surrounded by noise all day, yet inside everything felt completely hollow and gray.",1,Implicit/Metaphorical
+70,I had a wonderful time hanging out with an old friend today and felt truly grateful.,0,Recovery/Positive
+71,I finally fixed the broken chair in the living room using a simple tool kit.,0,Everyday/Neutral
+72,Finishing one tiny task felt like moving up a steep mountain in slow motion.,1,Implicit/Metaphorical
+73,"Nothing I do ever felt enough, and this depression kept pulling me further down.",1,Explicit Depression
+74,"I felt peaceful and grounded all day, enjoying the quiet progress I am making.",0,Recovery/Positive
+75,Sharing dinner with my family tonight reminded me how thankful I am for their love.,0,Recovery/Positive
+76,I feel trapped in a dark and hopeless place and can not see any way forward.,1,Explicit Depression
+77,Each day blurred together without a single moment that felt real or worth keeping.,1,Implicit/Metaphorical
+78,A sudden wave of dread hit me in the middle of the store and left me dizzy and weak.,1,Anxiety/Panic
+79,My breath turned shallow the moment I thought about speaking in front of a group.,1,Anxiety/Panic
+80,"I feel numb, defeated, and sure that life will never get better for me.",1,Explicit Depression
+81,"After cleaning the kitchen, I made a cup of green tea and checked my email.",0,Everyday/Neutral
+82,"My phone battery hit zero right when I needed the map, what a total disaster.",0,Sarcasm/Hyperbole
+83,"I feel restless and on edge all day, waiting for something terrible to happen.",1,Anxiety/Panic
+84,"The page refreshed right after I finished typing a long message, I am done with technology.",0,Sarcasm/Hyperbole
+85,"My heart is racing so fast out of nowhere and I feel short of breath, could this be a panic attack?",1,Anxiety/Panic
+86,"The library felt quiet this morning, so I managed to finish a whole chapter of my book.",0,Everyday/Neutral
+87,My mood felt steady all week and I feel more hopeful about the future.,0,Recovery/Positive
+88,Talking openly with my counselor today made me feel much lighter and supported.,0,Recovery/Positive
+89,I need to stop by the grocery store after work to pick up fresh fruit and milk.,0,Everyday/Neutral
+90,I feel broken down by depression and struggle to find any meaning in waking up.,1,Explicit Depression
+91,The cat slept on my keyboard all afternoon while I tried to read an article.,0,Everyday/Neutral
+92,"My alarm failed to ring and I woke up late in a total panic, I am dead haha.",0,Sarcasm/Hyperbole
+93,"Severe depression made it hard for me to get out of bed, eat properly, or care about life.",1,Explicit Depression
+94,"My computer froze right before I had to hand in my paper, classic luck.",0,Sarcasm/Hyperbole
+95,Typing the wrong password over and over again is real suffering.,0,Sarcasm/Hyperbole
+96,"I feel deeply depressed and hollow inside, unable to picture anything good ahead.",1,Explicit Depression
+97,"The weather forecast said it might rain later tonight, so I brought a light jacket.",0,Everyday/Neutral
+98,"Constant sadness, zero energy, and a deep sense of failure define almost every day.",1,Explicit Depression
+99,Everything I used to care about sat right in front of me and felt like it came from another life.,1,Implicit/Metaphorical
+100,"I forgot to save my report before the computer crashed, I might actually cry haha.",0,Sarcasm/Hyperbole

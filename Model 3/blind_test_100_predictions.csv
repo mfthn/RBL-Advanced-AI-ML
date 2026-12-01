@@ -1,0 +1,101 @@
+﻿id,text,category,expected_label,predicted_label,prob_class_1,is_correct
+1,"Oh awesome, my code crashed right before the deadline, just kill me now haha",Sarcasm/Hyperbole,0,0,0.427666,True
+2,"I have to wake up at 5 AM tomorrow for a meeting, I am literally dying.",Sarcasm/Hyperbole,0,0,0.441984,True
+3,"The room is so quiet, and the heavy weight on my chest never really goes away no matter how much I sleep.",Implicit/Metaphorical,1,0,0.389346,False
+4,"Just staring at the ceiling for hours, wondering if any of this exhausting routine even has a point.",Implicit/Metaphorical,1,0,0.431273,False
+5,"My heart is racing so fast out of nowhere and I feel short of breath, is this a severe panic attack?",Anxiety/Panic,1,0,0.409563,False
+6,I feel completely worthless and isolated from everyone around me. I don't see any future or purpose for myself.,Explicit Depression,1,0,0.394716,False
+7,Finally started going to therapy and taking small steps forward every day. Things are looking a bit brighter.,Recovery/Positive,0,0,0.419273,True
+8,Had a wonderful time hanging out with old friends today. So grateful for the little things in life.,Recovery/Positive,0,0,0.433531,True
+9,"Wi-Fi dropped during a graded submission, guess my soul is leaving my body today.",Sarcasm/Hyperbole,0,0,0.457673,True
+10,"Three back-to-back lectures on a Monday morning, I am officially dead inside.",Sarcasm/Hyperbole,0,0,0.428425,True
+11,"Oh great, spilled coffee all over my notes five minutes before class, end me.",Sarcasm/Hyperbole,0,0,0.436485,True
+12,Waiting twenty minutes for a two-minute elevator ride is peak torture.,Sarcasm/Hyperbole,0,0,0.458461,True
+13,"My phone battery hit 1% right as I needed the map, tragedy of the century.",Sarcasm/Hyperbole,0,0,0.468592,True
+14,"Rain started pouring the exact second I stepped out without an umbrella, love that for me.",Sarcasm/Hyperbole,0,0,0.45486,True
+15,"Forgot to save the file before Excel froze, I might actually perish.",Sarcasm/Hyperbole,0,0,0.448811,True
+16,"Stuck in bumper-to-bumper traffic for an hour, send help I am melting.",Sarcasm/Hyperbole,0,0,0.452707,True
+17,A 90-minute meeting that could have been an email just took ten years off my life.,Sarcasm/Hyperbole,0,0,0.457216,True
+18,"Dropped my slice of pizza face-down on the floor, why does fate hate me so.",Sarcasm/Hyperbole,0,0,0.411378,True
+19,"Typing a long paragraph only for the tab to refresh, I am done with technology.",Sarcasm/Hyperbole,0,0,0.489277,True
+20,"The grocery store moved all the aisles around again, I am losing my mind.",Sarcasm/Hyperbole,0,0,0.431862,True
+21,"My alarm didn't go off and I woke up in a panic, I am deceased.",Sarcasm/Hyperbole,0,0,0.417658,True
+22,Having to re-enter my password for the fourth time today is pure suffering.,Sarcasm/Hyperbole,0,0,0.444503,True
+23,"Stubbed my pinky toe on the table leg, tell my family I loved them.",Sarcasm/Hyperbole,0,0,0.44212,True
+24,"The printer jammed right before I had to hand in my printout, classic.",Sarcasm/Hyperbole,0,0,0.461306,True
+25,Running out of ice cream on a hot afternoon is an absolute disaster.,Sarcasm/Hyperbole,0,0,0.420884,True
+26,"Two software updates in one day, my patience has completely expired.",Sarcasm/Hyperbole,0,0,0.443884,True
+27,"Autocorrect changed a normal word into something ridiculous right before I hit send, kill me.",Sarcasm/Hyperbole,0,0,0.47065,True
+28,"Sitting in a freezing room while everyone else says it's warm, I'm turning into an icicle.",Sarcasm/Hyperbole,0,0,0.399213,True
+29,I go through the motions every day like a background character in a movie nobody watches.,Implicit/Metaphorical,1,0,0.41741,False
+30,Even simple replies to messages feel like lifting a boulder with tired hands.,Implicit/Metaphorical,1,0,0.450934,False
+31,"I'm surrounded by noise all day, yet inside it feels completely hollow and gray.",Implicit/Metaphorical,1,0,0.425503,False
+32,Sleep doesn't recharge anything anymore; I wake up just as drained as when I lay down.,Implicit/Metaphorical,1,0,0.406165,False
+33,Days blur together without a single moment that feels real or worth holding onto.,Implicit/Metaphorical,1,0,0.418611,False
+34,It takes me hours just to convince myself to stand up and start the morning.,Implicit/Metaphorical,1,0,0.373166,False
+35,"I put on a normal expression when people talk to me, then feel completely worn out alone.",Implicit/Metaphorical,1,0,0.435144,False
+36,Things I used to care about sit right in front of me and feel like they belong to someone else.,Implicit/Metaphorical,1,0,0.389826,False
+37,There's a quiet fog in my head that makes every tomorrow look heavy and distant.,Implicit/Metaphorical,1,0,0.449578,False
+38,"I keep checking the clock hoping the day will end, without knowing what I'm waiting for.",Implicit/Metaphorical,1,0,0.377387,False
+39,"Everything feels muted, like listening to life through a thick wall.",Implicit/Metaphorical,1,0,0.471342,False
+40,"I don't even feel angry anymore, just flat and weighed down by nothing specific.",Implicit/Metaphorical,1,0,0.403528,False
+41,Finishing a small task feels like climbing a mountain in slow motion.,Implicit/Metaphorical,1,0,0.451941,False
+42,I sit with my coat on for an hour before leaving because stepping out feels so heavy.,Implicit/Metaphorical,1,0,0.41219,False
+43,My phone stays silent and somehow that feels both relieving and strangely cold.,Implicit/Metaphorical,1,0,0.435705,False
+44,"I'm present in the room, yet mentally miles away and barely anchored to anything.",Implicit/Metaphorical,1,0,0.452534,False
+45,Even good news passes over me like wind without leaving any warmth behind.,Implicit/Metaphorical,1,0,0.425982,False
+46,I feel like an empty battery stuck at low power mode for weeks on end.,Implicit/Metaphorical,1,0,0.455628,False
+47,Carrying this quiet heaviness around makes small talk feel almost impossible.,Implicit/Metaphorical,1,0,0.456803,False
+48,"I keep showing up out of habit, with very little spark left underneath.",Implicit/Metaphorical,1,0,0.447918,False
+49,My hands are shaking and my chest feels tight even though nothing dangerous is happening right now.,Anxiety/Panic,1,0,0.410464,False
+50,I can't stop overthinking worst-case scenarios and my stomach has been in knots all afternoon.,Anxiety/Panic,1,0,0.400231,False
+51,A sudden wave of dread hit me in the middle of the store and I felt dizzy and lightheaded.,Anxiety/Panic,1,0,0.46457,False
+52,My mind won't shut off at night and I keep replaying every small mistake I made today.,Anxiety/Panic,1,0,0.393144,False
+53,"I feel restless and on edge all day, bracing for something bad to happen.",Anxiety/Panic,1,0,0.412146,False
+54,"Sudden sweating, pounding heart, and a feeling of losing control came out of nowhere.",Anxiety/Panic,1,0,0.406244,False
+55,Even ordinary phone calls make my heart thump and my throat feel constricted.,Anxiety/Panic,1,0,0.4449,False
+56,I've been worrying constantly about everything and it's hard to catch a calm breath.,Anxiety/Panic,1,0,0.406801,False
+57,When crowds get too loud I feel trapped and my pulse shoots up rapidly.,Anxiety/Panic,1,0,0.446812,False
+58,I wake up with my heart racing and an immediate sense of impending doom.,Anxiety/Panic,1,0,0.385235,False
+59,Constant tension in my shoulders and racing thoughts have made it hard to focus.,Anxiety/Panic,1,0,0.448955,False
+60,I feel overwhelmed by small decisions and start spiralling into anxious thoughts.,Anxiety/Panic,1,0,0.428817,False
+61,My breathing gets shallow whenever I think about speaking up in a group.,Anxiety/Panic,1,0,0.419637,False
+62,An unexplained surge of panic made me feel like I needed to escape immediately.,Anxiety/Panic,1,0,0.462211,False
+63,I'm constantly checking things over and over because the anxious doubt won't let go.,Anxiety/Panic,1,0,0.392877,False
+64,Nervousness has been building up all week and leaves me feeling shaky and exhausted.,Anxiety/Panic,1,0,0.403067,False
+65,"I have felt persistently hopeless and empty for weeks, and nothing brings me joy anymore.",Explicit Depression,1,0,0.413282,False
+66,I feel like a burden to everyone around me and deeply depressed most of the day.,Explicit Depression,1,0,0.422286,False
+67,"Severe depression has made it hard to get out of bed, eat properly, or care about anything.",Explicit Depression,1,0,0.413977,False
+68,"I feel numb, defeated, and convinced that things will never get better for me.",Explicit Depression,1,0,0.375174,False
+69,"Every day feels overwhelming and hopeless, with a constant sadness I cannot shake.",Explicit Depression,1,0,0.427984,False
+70,I have lost interest in everything I used to enjoy and feel completely alone in my depression.,Explicit Depression,1,0,0.418732,False
+71,Deep feelings of worthlessness and despair have been weighing on me day after day.,Explicit Depression,1,0,0.429081,False
+72,"I feel trapped in a dark, hopeless state and don't see any way forward.",Explicit Depression,1,0,0.430432,False
+73,My depression has gotten heavier lately and I feel exhausted from just existing.,Explicit Depression,1,0,0.402056,False
+74,"I feel completely disconnected from life, sad all the time, and without hope.",Explicit Depression,1,0,0.394215,False
+75,"Constant low mood, emptiness, and self-criticism have taken over my daily life.",Explicit Depression,1,0,0.431267,False
+76,"I feel profoundly lonely and depressed, even when people try to reach out to me.",Explicit Depression,1,0,0.412375,False
+77,"There is no sense of hope left in how I see my future right now, just heavy sadness.",Explicit Depression,1,0,0.392172,False
+78,I feel broken down by depression and struggle to find any meaning in the week ahead.,Explicit Depression,1,0,0.424465,False
+79,"Persistent sadness, lack of energy, and feelings of helplessness define almost every day.",Explicit Depression,1,0,0.395652,False
+80,"I feel deeply depressed and hollow inside, unable to see anything positive ahead.",Explicit Depression,1,0,0.428787,False
+81,Went for a morning walk in the park and felt genuinely refreshed and calm.,Recovery/Positive,0,0,0.39495,True
+82,I'm proud of the progress I've made this month in sticking to a healthier sleep routine.,Recovery/Positive,0,0,0.397198,True
+83,Had a meaningful talk with a counselor and left feeling much lighter and supported.,Recovery/Positive,0,0,0.422435,True
+84,Finished a project I've been working on and feel motivated for what comes next.,Recovery/Positive,0,0,0.416302,True
+85,Cooked a warm meal at home and enjoyed a peaceful evening reading a good book.,Recovery/Positive,0,0,0.433729,True
+86,My mood has been steady lately and I feel more hopeful about the coming weeks.,Recovery/Positive,0,0,0.386481,True
+87,Reconnected with a friend over coffee and laughed harder than I have in a while.,Recovery/Positive,0,0,0.424228,True
+88,Practicing breathing exercises helped me stay grounded during a busy afternoon.,Recovery/Positive,0,0,0.4292,True
+89,I feel more resilient and patient with myself as I keep learning new habits.,Recovery/Positive,0,0,0.449072,True
+90,Sunny weather and a relaxed weekend gave me plenty of energy for the new week.,Recovery/Positive,0,0,0.406986,True
+91,Opened up to someone I trust today and felt a real sense of relief afterward.,Recovery/Positive,0,0,0.395566,True
+92,Enjoyed listening to music while organizing my workspace; feeling clear-headed.,Recovery/Positive,0,0,0.418033,True
+93,"Step by step, my confidence and energy are coming back in a really steady way.",Recovery/Positive,0,0,0.396388,True
+94,Shared dinner with family tonight and felt genuinely thankful for their support.,Recovery/Positive,0,0,0.44112,True
+95,Took a proper break this afternoon and came back feeling focused and upbeat.,Recovery/Positive,0,0,0.401081,True
+96,I'm starting to feel more like myself again and looking forward to upcoming plans.,Recovery/Positive,0,0,0.347665,True
+97,A good workout and plenty of water turned a sluggish morning into a great day.,Recovery/Positive,0,0,0.402406,True
+98,"Felt calm and centered all day, appreciating the quiet progress I'm making.",Recovery/Positive,0,0,0.409566,True
+99,Had a productive study session and celebrated with a dessert I really liked.,Recovery/Positive,0,0,0.462497,True
+100,"Feeling hopeful, steady, and ready to take on whatever this week brings.",Recovery/Positive,0,0,0.372624,True
